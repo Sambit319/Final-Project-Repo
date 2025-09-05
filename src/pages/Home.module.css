@@ -1,0 +1,63 @@
+/* Navbar */
+.navbar {
+  background-color: #1a237e;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: #ffffff !important;
+}
+
+.navbar .nav-link.active {
+  font-weight: bold;
+  color: #ffca28 !important;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #00897b, #1976d2);
+  color: #ffffff;
+}
+
+.hero .btn {
+  background-color: #ffffff;
+  color: #1976d2;
+  border: none;
+}
+
+.hero .btn:hover {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+/* Event Highlights Section */
+.event-highlights {
+  background-color: #f3e5f5;
+}
+
+.event-highlights .card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.5rem;
+  transition: transform 0.2s ease;
+}
+
+.event-highlights .card:hover {
+  transform: scale(1.03);
+}
+
+/* Countdown Section */
+.countdown-timer {
+  background-color: #0d1b2a;
+  color: #ffffff;
+}
+
+/* Testimonials */
+.testimonials {
+  background-color: #fafafa;
+}
+
+/* Footer */
+footer {
+  color: #f5f5f5;
+} 
